@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "745299469742",
+    "project_id": "aai-4b913",
+    "storage_bucket": "aai-4b913.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745299469742:android:aff999026fdedcbcdf943f",
+        "android_client_info": {
+          "package_name": "com.android.clipcart"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "745299469742-nanoutojk7761vkhop5au2qgvhv7fifp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQd0TjRhI-VPy9Gd80awGfLf3e740-Yr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "745299469742-nanoutojk7761vkhop5au2qgvhv7fifp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745299469742:android:592b04eea7a0d49adf943f",
+        "android_client_info": {
+          "package_name": "com.example.logim"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "745299469742-nanoutojk7761vkhop5au2qgvhv7fifp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQd0TjRhI-VPy9Gd80awGfLf3e740-Yr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "745299469742-nanoutojk7761vkhop5au2qgvhv7fifp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
